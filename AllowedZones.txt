@@ -18,6 +18,13 @@ fileq.*
 *.fileditchfiles.*
 www.pixeldrain.net
 *.fileq.*
+castr.com
+stream-hls.castr.net
+*.castr.net
+stream-hls.castr.*
+*.castr.com
+castr.*
+*.castr.*
 vik1ngfile.site
 vik1ngfile.*
 *.vik1ngfile.site
